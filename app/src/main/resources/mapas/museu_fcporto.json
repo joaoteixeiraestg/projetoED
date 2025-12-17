@@ -1,0 +1,43 @@
+{
+  "nome": "Museu FC Porto: A Rota das Glórias",
+  "divisoes": [
+    { "nome": "Entrada Principal (Valquíria)", "tipo": "ENTRADA" },
+    { "nome": "Entrada Lateral (Dragão Azul)", "tipo": "ENTRADA" },
+    { "nome": "Entrada dos Sócios (Portão Nobre)", "tipo": "ENTRADA" },
+    { "nome": "Entrada VIP (Camarote Presidencial)", "tipo": "ENTRADA" },
+    { "nome": "Bilheteira e Loja Azul", "tipo": "NORMAL" },
+    { "nome": "O Coração do Dragão (Hall)", "tipo": "NORMAL" },
+    { "nome": "Galeria das Origens", "tipo": "NORMAL" },
+    { "nome": "Corredor dos Presidentes", "tipo": "ENIGMA" },
+    { "nome": "Sala das Camisolas Históricas", "tipo": "NORMAL" },
+    { "nome": "Ecrã Interativo dos Jogos", "tipo": "ENIGMA" },
+    { "nome": "Sala dos Recordes Nacionais", "tipo": "NORMAL" },
+    { "nome": "Sala da Alavanca Norte (Mística)", "tipo": "ALAVANCA", "desbloqueiaPassagens": ["Sala de Imprensa"] },
+    { "nome": "Sala da Alavanca Sul (Tática)", "tipo": "ALAVANCA", "desbloqueiaPassagens": ["Sala da Taça Intercontinental"] },
+    { "nome": "Sala de Imprensa", "tipo": "NORMAL", "bloqueada": true },
+    { "nome": "Balneário dos Campeões", "tipo": "NORMAL" },
+    { "nome": "Galeria dos Troféus Europeus", "tipo": "ENIGMA" },
+    { "nome": "Antecâmara dos Dragões de Ouro", "tipo": "NORMAL" },
+    { "nome": "Sala da Taça Intercontinental", "tipo": "TESOURO", "bloqueada": true }
+  ],
+  "corredores": [
+    { "de": "Entrada Principal (Valquíria)", "para": "Bilheteira e Loja Azul" },
+    { "de": "Entrada Lateral (Dragão Azul)", "para": "Bilheteira e Loja Azul" },
+    { "de": "Entrada dos Sócios (Portão Nobre)", "para": "O Coração do Dragão (Hall)" },
+    { "de": "Entrada VIP (Camarote Presidencial)", "para": "O Coração do Dragão (Hall)" },
+    { "de": "Bilheteira e Loja Azul", "para": "O Coração do Dragão (Hall)" },
+    { "de": "O Coração do Dragão (Hall)", "para": "Galeria das Origens" },
+    { "de": "O Coração do Dragão (Hall)", "para": "Corredor dos Presidentes" },
+    { "de": "Galeria das Origens", "para": "Sala das Camisolas Históricas" },
+    { "de": "Corredor dos Presidentes", "para": "Ecrã Interativo dos Jogos" },
+    { "de": "Sala das Camisolas Históricas", "para": "Sala dos Recordes Nacionais" },
+    { "de": "Ecrã Interativo dos Jogos", "para": "Sala da Alavanca Norte (Mística)" },
+    { "de": "Sala dos Recordes Nacionais", "para": "Sala da Alavanca Sul (Tática)" },
+    { "de": "Sala da Alavanca Norte (Mística)", "para": "Sala de Imprensa" },
+    { "de": "Sala de Imprensa", "para": "Balneário dos Campeões" },
+    { "de": "Sala da Alavanca Sul (Tática)", "para": "Galeria dos Troféus Europeus" },
+    { "de": "Balneário dos Campeões", "para": "Galeria dos Troféus Europeus" },
+    { "de": "Galeria dos Troféus Europeus", "para": "Antecâmara dos Dragões de Ouro" },
+    { "de": "Antecâmara dos Dragões de Ouro", "para": "Sala da Taça Intercontinental" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "nome": "Labirinto do Iniciante",
+  "divisoes": [
+    { "nome": "Entrada Norte", "tipo": "ENTRADA" },
+    { "nome": "Entrada Sul", "tipo": "ENTRADA" },
+    { "nome": "Entrada Este", "tipo": "ENTRADA" },
+    { "nome": "Entrada Oeste", "tipo": "ENTRADA" },
+    { "nome": "Sala Central", "tipo": "NORMAL" },
+    { "nome": "Sala do Enigma", "tipo": "ENIGMA" },
+    { "nome": "Sala do Tesouro", "tipo": "TESOURO" }
+  ],
+  "corredores": [
+    { "de": "Entrada Norte", "para": "Sala Central" },
+    { "de": "Entrada Sul", "para": "Sala Central" },
+    { "de": "Entrada Este", "para": "Sala Central" },
+    { "de": "Entrada Oeste", "para": "Sala Central" },
+    { "de": "Sala Central", "para": "Sala do Enigma" },
+    { "de": "Sala do Enigma", "para": "Sala do Tesouro" }
+  ]
+}
+

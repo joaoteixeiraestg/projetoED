@@ -1,0 +1,55 @@
+{
+  "nome": "Labirinto das Sombras",
+  "divisoes": [
+    {
+      "nome": "Entrada Norte",
+      "tipo": "ENTRADA"
+    },
+    {
+      "nome": "Entrada Sul",
+      "tipo": "ENTRADA"
+    },
+    {
+      "nome": "Entrada Este",
+      "tipo": "ENTRADA"
+    },
+    {
+      "nome": "Entrada Oeste",
+      "tipo": "ENTRADA"
+    },
+    {
+      "nome": "Sala das Sombras",
+      "tipo": "NORMAL"
+    },
+    {
+      "nome": "Sala do Espelho",
+      "tipo": "NORMAL"
+    },
+    {
+      "nome": "Sala da Alavanca",
+      "tipo": "ALAVANCA",
+      "desbloqueiaPassagens": ["Sala do Tesouro"]
+    },
+    {
+      "nome": "Sala do Enigma",
+      "tipo": "ENIGMA"
+    },
+    {
+      "nome": "Sala do Tesouro",
+      "tipo": "TESOURO",
+      "bloqueada": true
+    }
+  ],
+  "corredores": [
+    { "de": "Entrada Norte", "para": "Sala das Sombras" },
+    { "de": "Entrada Sul", "para": "Sala do Espelho" },
+    { "de": "Entrada Este", "para": "Sala das Sombras" },
+    { "de": "Entrada Oeste", "para": "Sala do Espelho" },
+    { "de": "Sala das Sombras", "para": "Sala do Espelho" },
+    { "de": "Sala das Sombras", "para": "Sala da Alavanca" },
+    { "de": "Sala do Espelho", "para": "Sala do Enigma" },
+    { "de": "Sala da Alavanca", "para": "Sala do Tesouro" },
+    { "de": "Sala do Enigma", "para": "Sala do Tesouro" }
+  ]
+}
+

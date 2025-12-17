@@ -1,0 +1,43 @@
+{
+  "nome": "Labirinto do Dragão",
+  "divisoes": [
+    { "nome": "Entrada Principal", "tipo": "ENTRADA" },
+    { "nome": "Entrada Secreta", "tipo": "ENTRADA" },
+    { "nome": "Entrada dos Fundos", "tipo": "ENTRADA" },
+    { "nome": "Entrada da Torre", "tipo": "ENTRADA" },
+    { "nome": "Hall de Entrada", "tipo": "NORMAL" },
+    { "nome": "Corredor Escuro", "tipo": "NORMAL" },
+    { "nome": "Sala das Armaduras", "tipo": "NORMAL" },
+    { "nome": "Sala do Trono Vazio", "tipo": "ENIGMA" },
+    { "nome": "Câmara das Tochas", "tipo": "NORMAL" },
+    { "nome": "Biblioteca Antiga", "tipo": "ENIGMA" },
+    { "nome": "Sala da Alavanca Norte", "tipo": "ALAVANCA", "desbloqueiaPassagens": ["Passagem Secreta"] },
+    { "nome": "Sala da Alavanca Sul", "tipo": "ALAVANCA", "desbloqueiaPassagens": ["Câmara do Tesouro"] },
+    { "nome": "Passagem Secreta", "tipo": "NORMAL", "bloqueada": true },
+    { "nome": "Sala do Espelho Mágico", "tipo": "NORMAL" },
+    { "nome": "Câmara do Guardião", "tipo": "ENIGMA" },
+    { "nome": "Antecâmara do Tesouro", "tipo": "NORMAL" },
+    { "nome": "Câmara do Tesouro", "tipo": "TESOURO", "bloqueada": true }
+  ],
+  "corredores": [
+    { "de": "Entrada Principal", "para": "Hall de Entrada" },
+    { "de": "Entrada Secreta", "para": "Corredor Escuro" },
+    { "de": "Entrada dos Fundos", "para": "Hall de Entrada" },
+    { "de": "Entrada da Torre", "para": "Corredor Escuro" },
+    { "de": "Hall de Entrada", "para": "Corredor Escuro" },
+    { "de": "Hall de Entrada", "para": "Sala das Armaduras" },
+    { "de": "Corredor Escuro", "para": "Sala do Trono Vazio" },
+    { "de": "Sala das Armaduras", "para": "Câmara das Tochas" },
+    { "de": "Sala do Trono Vazio", "para": "Biblioteca Antiga" },
+    { "de": "Câmara das Tochas", "para": "Biblioteca Antiga" },
+    { "de": "Câmara das Tochas", "para": "Sala da Alavanca Norte" },
+    { "de": "Biblioteca Antiga", "para": "Sala da Alavanca Sul" },
+    { "de": "Sala da Alavanca Norte", "para": "Passagem Secreta" },
+    { "de": "Passagem Secreta", "para": "Sala do Espelho Mágico" },
+    { "de": "Sala da Alavanca Sul", "para": "Sala do Espelho Mágico" },
+    { "de": "Sala do Espelho Mágico", "para": "Câmara do Guardião" },
+    { "de": "Câmara do Guardião", "para": "Antecâmara do Tesouro" },
+    { "de": "Antecâmara do Tesouro", "para": "Câmara do Tesouro" }
+  ]
+}
+

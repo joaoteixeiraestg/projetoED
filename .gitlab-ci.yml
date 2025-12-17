@@ -1,0 +1,21 @@
+image: gradle:8.10-jdk22
+
+variables:
+  # Desliga o clone automático do GitLab. O código é clonado manualmente no script.
+  GIT_STRATEGY: "none"
+
+stages:
+  - build
+
+build:
+  stage: build
+  script:
+    # 1. Instalar git dentro do container (a imagem do Gradle não traz git por padrão)
+    - apt-get update && apt-get install -y git
+
+    # 2. Clonar o repositório *manualmente* usando o CI_JOB_TOKEN
+    - git clone "https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.estg.ipp.pt/grupo90ed_tp/ed-tp.git" .
+
+    # 3. Executar o Gradle
+    - gradle test
+    # Nota: Mantenha 'gradle test' já que estamos a focar em testes agora.

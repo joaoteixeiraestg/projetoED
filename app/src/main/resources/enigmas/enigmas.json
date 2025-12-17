@@ -1,0 +1,53 @@
+{
+  "enigmas": [
+    {
+      "id": "E001",
+      "pergunta": "Quem marcou o golo da vitória de Portugal na final do Euro 2016?",
+      "opcoes": ["Ronaldo", "Éder", "Quaresma", "Nani"],
+      "respostaCorreta": 1
+    },
+    {
+      "id": "E002",
+      "pergunta": "Qual é a capital de Portugal?",
+      "opcoes": ["Madrid", "Lisboa", "Porto", "Coimbra"],
+      "respostaCorreta": 1
+    },
+    {
+      "id": "E003",
+      "pergunta": "Qual destes clubes é conhecido como 'Os Dragões'?",
+      "opcoes": ["Benfica", "Sporting", "Porto", "Braga"],
+      "respostaCorreta": 2
+    },
+    {
+      "id": "E004",
+      "pergunta": "Quem descobriu o caminho marítimo para a Índia?",
+      "opcoes": ["Cristovão Colombo", "Pedro Álvares Cabral", "Vasco da Gama", "Infante D. Henrique"],
+      "respostaCorreta": 2
+    },
+    {
+      "id": "E005",
+      "pergunta": "Qual foi o primeiro rei de Portugal?",
+      "opcoes": ["D.Dinis", "D. Afonso Henriques", "D. João I", "D. Sancho I"],
+      "respostaCorreta": 1
+    },
+    {
+      "id": "E006",
+      "pergunta": "De que cidade são originários os famosos 'Ovos Moles'?",
+      "opcoes": ["Lisboa", "Aveiro", "Coimbra", "Sintra"],
+      "respostaCorreta": 1
+    },
+    {
+      "id": "E007",
+      "pergunta": "Quantas Bolas de Ouro ganhou Cristiano Ronaldo?",
+      "opcoes": ["3", "4", "5", "7"],
+      "respostaCorreta": 2
+    },
+    {
+      "id": "E008",
+      "pergunta": "Qual era a moeda usada em Portugal antes do Euro?",
+      "opcoes": ["Real", "Peseta", "Escudo", "Franco"],
+      "respostaCorreta": 2
+    }
+  ]
+}
+
